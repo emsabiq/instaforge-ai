@@ -1,0 +1,20 @@
+{
+  "userId": "8814395903",
+  "projectId": "tg-8814395903-1795791499361",
+  "baseImageTelegramFileId": null,
+  "baseImageLocalPath": null,
+  "frame1Path": null,
+  "frame2Path": null,
+  "lastEndFramePath": null,
+  "prompt": null,
+  "status": "new",
+  "createdAt": "2026-11-27T14:58:19.361Z",
+  "updatedAt": "2026-11-27T14:58:19.361Z",
+  "frame1Instruction": null,
+  "frame2Instruction": null,
+  "frame1BaseImageTelegramFileId": null,
+  "frame2BaseImageTelegramFileId": null,
+  "outputVideoPath": null,
+  "firstFramePath": null,
+  "lastError": null
+}
